@@ -64,7 +64,7 @@ export const projects: Project[] = [
     tech: ['Canvas', 'Vite', 'Vitest', 'Playwright'],
     year: 2026,
     featured: true,
-    demo: 'https://neubauerlukas207-cell.github.io/pathfinding-visualizer/',
+    demo: 'https://naubii.github.io/pathfinding-visualizer/',
   },
   {
     repo: 'cnb-rates-pipeline',
@@ -75,7 +75,7 @@ export const projects: Project[] = [
     tech: ['httpx', 'SQLite', 'pytest', 'Playwright', 'GitHub Actions cron'],
     year: 2026,
     featured: true,
-    demo: 'https://neubauerlukas207-cell.github.io/cnb-rates-pipeline/',
+    demo: 'https://naubii.github.io/cnb-rates-pipeline/',
   },
   {
     repo: 'cedr-db',
@@ -96,7 +96,7 @@ export const projects: Project[] = [
     tech: ['Prattův parser', 'Interpret', 'Web Worker', 'Vitest', 'Playwright'],
     year: 2026,
     featured: true,
-    demo: 'https://neubauerlukas207-cell.github.io/lumen-lang/',
+    demo: 'https://naubii.github.io/lumen-lang/',
   },
   {
     repo: 'rust-raytracer',
@@ -147,7 +147,7 @@ export const projects: Project[] = [
     tech: ['NumPy', 'pytest', 'mypy', 'Ruff', 'GitHub Pages'],
     year: 2026,
     featured: true,
-    demo: 'https://neubauerlukas207-cell.github.io/numpy-neural-net/',
+    demo: 'https://naubii.github.io/numpy-neural-net/',
   },
   {
     repo: 'web-synth',
@@ -158,7 +158,7 @@ export const projects: Project[] = [
     tech: ['Web Audio API', 'Vite', 'Canvas', 'Vitest', 'Playwright'],
     year: 2026,
     featured: true,
-    demo: 'https://neubauerlukas207-cell.github.io/web-synth/',
+    demo: 'https://naubii.github.io/web-synth/',
   },
   {
     repo: 'kotlin-markdown',
@@ -186,7 +186,7 @@ export const projects: Project[] = [
     languages: ['Dart'],
     tech: ['Flutter', 'Riverpod', 'Material 3', 'shared_preferences'],
     year: 2026,
-    demo: 'https://neubauerlukas207-cell.github.io/flutter-habits/',
+    demo: 'https://naubii.github.io/flutter-habits/',
   },
   {
     repo: 'blazor-budget',
@@ -196,7 +196,7 @@ export const projects: Project[] = [
     languages: ['C#'],
     tech: ['Blazor WebAssembly', '.NET 8', 'SVG', 'xUnit', 'bUnit'],
     year: 2026,
-    demo: 'https://neubauerlukas207-cell.github.io/blazor-budget/',
+    demo: 'https://naubii.github.io/blazor-budget/',
   },
   {
     repo: 'r-weather-analysis',
@@ -206,7 +206,7 @@ export const projects: Project[] = [
     languages: ['R'],
     tech: ['Quarto', 'ggplot2', 'dplyr', 'testthat', 'Open-Meteo API'],
     year: 2026,
-    demo: 'https://neubauerlukas207-cell.github.io/r-weather-analysis/',
+    demo: 'https://naubii.github.io/r-weather-analysis/',
   },
   {
     repo: 'julia-nbody',
@@ -252,7 +252,7 @@ export const projects: Project[] = [
     languages: ['Ruby'],
     tech: ['Ruby 3.3', 'CSP', 'simulované žíhání', 'RSpec', 'RuboCop'],
     year: 2026,
-    demo: 'https://neubauerlukas207-cell.github.io/ruby-timetable-solver/',
+    demo: 'https://naubii.github.io/ruby-timetable-solver/',
   },
   {
     repo: 'chip8-emulator',
@@ -291,14 +291,14 @@ export const projects: Project[] = [
     year: 2026,
   },
   {
-    repo: 'neubauerlukas207-cell.github.io',
+    repo: 'naubii.github.io',
     title: 'Toto portfolio',
     description: 'React + TypeScript web s filtrováním a hledáním, tmavým režimem, živými daty z GitHub API, testy a automatickým nasazením.',
     category: 'web',
     languages: ['TypeScript'],
     tech: ['React 19', 'Vite', 'Vitest', 'GitHub Actions'],
     year: 2026,
-    demo: 'https://neubauerlukas207-cell.github.io',
+    demo: 'https://naubii.github.io',
   },
   {
     repo: 'pjp-compiler',

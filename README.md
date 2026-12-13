@@ -1,8 +1,8 @@
 # Portfolio
 
-[![CI a nasazení](https://github.com/neubauerlukas207-cell/neubauerlukas207-cell.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/neubauerlukas207-cell/neubauerlukas207-cell.github.io/actions/workflows/deploy.yml)
+[![CI a nasazení](https://github.com/naubii/naubii.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/naubii/naubii.github.io/actions/workflows/deploy.yml)
 
-**Živě:** <https://neubauerlukas207-cell.github.io>
+**Živě:** <https://naubii.github.io>
 
 Osobní portfolio – přehled projektů s filtrováním podle kategorie a jazyka, fulltextovým hledáním, tmavým režimem a živými daty z GitHub API.
 
